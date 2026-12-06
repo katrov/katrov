@@ -24,7 +24,7 @@
 ## Now
 
 - **[revdeck](https://github.com/katrov/revdeck)** — agent-first code review for GitLab and GitHub. Local daemon, MCP server, CLI and web UI.
-- **[agentbox](https://github.com/katrov/agentbox)** — self-hosted browser workspace for AI agents: terminals with Claude Code, Codex, Kimi and others, a GUI with Cursor, TOTP login and power toggles.
+- **[agentport](https://github.com/katrov/agentport)** — self-hosted browser workspace for AI agents: terminals with Claude Code, Codex, Kimi and others, a GUI with Cursor, TOTP login and power toggles.
 - **[katrov.dev](https://katrov.dev/projects/)** — offline developer tools (Base64, JWT, regex, diff, contrast, UUID…) and a daily IT news digest in two languages.
 
 ## Stack
